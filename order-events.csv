@@ -1,0 +1,5 @@
+order_id, timestamp, event_type, actor, note
+ORD-001, 2024-06-01T10:00:00Z, VALIDATE_OK, System, Validated successfully
+ORD-001, 2024-06-01T10:05:00Z, START_PROCESS, Worker, Processing started
+ORD-001, 2024-06-01T10:30:00Z, FINISH, Worker, Order complete
+ORD-002, 2024-06-01T11:00:00Z, INVALID_EVENT, System, This should fail
